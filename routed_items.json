@@ -41084,6 +41084,29 @@
     "providers_agree": true
   },
   {
+    "source": "wublockchainenglish",
+    "source_type": "third_party",
+    "title": "Pantera: Crypto Prices May Fall Further Before Recovering as Market Fear Nears Its Peak",
+    "text": "Pantera: Crypto Prices May Fall Further Before Recovering as Market Fear Nears Its Peak\n\nPantera Capital said in its December investor letter that AI-driven advances in mathematics have raised concerns about the security of blockchain cryptography. Public research has yet to demonstrate a practical attack on the digital signatures used by networks such as Bitcoin, Ethereum, and Solana. Pantera believes fear in the crypto market is nearing its peak, though prices may fall further before recovering.\n\nOver the long term, Pantera is focusing its investments on where blockchain intersects with money, markets, and machines. This includes stablecoins, asset tokenization, prediction markets, and onchain financial infrastructure for AI agents. \u2014 [link](https://wublockchain.xyz/news/news-22075)",
+    "timestamp_utc": "2026-12-19T05:11:05+00:00",
+    "url": "https://t.me/wublockchainenglish/27211",
+    "raw_id": "27211",
+    "layer1_reason": "no junk pattern matched (default pass)",
+    "category": "none",
+    "specificity": "vague",
+    "reasoning": "API ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+    "authority_weight": 0.6,
+    "specificity_score": 0.2,
+    "confidence_score": 0.0,
+    "confirmed": false,
+    "symbols_affected": [
+      "SOL"
+    ],
+    "rubric_version": 3,
+    "provider": "groq",
+    "final_confirmed": false
+  },
+  {
     "source": "watcherguru",
     "source_type": "third_party",
     "title": "**JUST IN:** $47,000 Bitcoin",
@@ -43643,27 +43666,6 @@
     "final_confirmed": false
   },
   {
-    "source": "wublockchainenglish",
-    "source_type": "third_party",
-    "title": "Bloomberg: Bitcoin and Gold Rout Could Have Eroded 76% of Tether\u2019s Excess Reserves",
-    "text": "Bloomberg: Bitcoin and Gold Rout Could Have Eroded 76% of Tether\u2019s Excess Reserves\n\nAccording to Bloomberg, Tether held $19.08 billion in physical gold and $8.37 billion in Bitcoin at the end of September, with excess reserves of $7.95 billion. Based on recent market lows, the two holdings would have incurred a combined paper loss of $6.06 billion, reducing its excess reserves by roughly 76% to $1.9 billion, assuming no other changes in assets or liabilities. Tether responded that its current excess reserves exceed $6 billion, USDT remains fully backed and overcollateralized, and the company continues to generate operating profits and cash flows from interest-bearing assets. Tether did not provide an updated breakdown of its reserves or liabilities. \u2014 [link](https://wublockchain.xyz/news/news-22032)",
-    "timestamp_utc": "2026-12-15T11:53:30+00:00",
-    "url": "https://t.me/wublockchainenglish/27171",
-    "raw_id": "27171",
-    "layer1_reason": "no junk pattern matched (default pass)",
-    "category": "none",
-    "specificity": "vague",
-    "reasoning": "API ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
-    "authority_weight": 0.6,
-    "specificity_score": 0.2,
-    "confidence_score": 0.0,
-    "confirmed": false,
-    "symbols_affected": [],
-    "rubric_version": 3,
-    "provider": "groq",
-    "final_confirmed": false
-  },
-  {
     "source": "CoinDeskGlobal",
     "source_type": "third_party",
     "title": "[**Live news: bitcoin rebounds to $45,000 as dollar eyes eighth weekly gain**](https://www.coindesk.",
@@ -43706,27 +43708,6 @@
     "final_confirmed": false
   },
   {
-    "source": "wublockchainenglish",
-    "source_type": "third_party",
-    "title": "HashKey MENA Partners With UAE Bank Mashreq to Explore Digital Asset and Retail Banking Services",
-    "text": "HashKey MENA Partners With UAE Bank Mashreq to Explore Digital Asset and Retail Banking Services\n\nHashKey MENA, a Dubai-licensed digital asset exchange under HashKey Group, announced on December 14 that it has signed a memorandum of understanding (MoU) with UAE bank Mashreq to explore collaboration in digital assets, retail banking, technology, and customer experience. The partnership aims to connect HashKey MENA\u2019s regulated digital asset services with Mashreq\u2019s banking services and marks further progress in HashKey\u2019s \u201cAsia Connect\u201d strategy across Asia and the Middle East. \u2014 [link](https://wublockchain.xyz/news/news-22031)",
-    "timestamp_utc": "2026-12-15T08:26:38+00:00",
-    "url": "https://t.me/wublockchainenglish/27170",
-    "raw_id": "27170",
-    "layer1_reason": "event-keyword override",
-    "category": "none",
-    "specificity": "vague",
-    "reasoning": "API ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
-    "authority_weight": 0.6,
-    "specificity_score": 0.2,
-    "confidence_score": 0.0,
-    "confirmed": false,
-    "symbols_affected": "systemwide",
-    "rubric_version": 3,
-    "provider": "groq",
-    "final_confirmed": false
-  },
-  {
     "source": "CoinDeskGlobal",
     "source_type": "third_party",
     "title": "[**Quantum computers are prone to errors. Researchers may have a way to fix that.**](https://www.coi",
@@ -43764,30 +43745,6 @@
     "confidence_score": 0.0,
     "confirmed": false,
     "symbols_affected": [],
-    "rubric_version": 3,
-    "provider": "groq",
-    "final_confirmed": false
-  },
-  {
-    "source": "wublockchainenglish",
-    "source_type": "third_party",
-    "title": "Signature Nonce Flaws Expose $6.6M in Crypto Assets as Researchers Recover Over 410,000 Private Keys",
-    "text": "Signature Nonce Flaws Expose $6.6M in Crypto Assets as Researchers Recover Over 410,000 Private Keys\n\nSecurity researcher Juliano Rizzo highlighted a recent study in which researchers analyzed approximately 10.7 billion digital signatures across Bitcoin, Ethereum, Solana, Cardano and internet security protocols, recovering 410,566 private keys due to flaws in nonce generation and reuse. Most were one-off Cardano keys with zero balances. The recovered blockchain keys controlled approximately $6.6 million in assets as of the respective data cutoffs, with just 678 Bitcoin Taproot keys controlling nearly 103 BTC and accounting for 98% of the total exposed asset value.\n\nThe researchers reported vulnerabilities affecting two wallet addresses associated with a major crypto exchange, but both reports were closed as duplicates, and the affected funds remained in vulnerable wallets at the time of writing. Some vulnerable software implementations remain unidentified, and the amount of funds still at risk is unknown. Rizzo warned that fixing nonce generation does not restore the security of previously compromised private keys. \u2014 [link](https://wublockchain.xyz/news/news-22030)",
-    "timestamp_utc": "2026-12-15T03:46:29+00:00",
-    "url": "https://t.me/wublockchainenglish/27169",
-    "raw_id": "27169",
-    "layer1_reason": "event-keyword override",
-    "category": "none",
-    "specificity": "vague",
-    "reasoning": "API ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
-    "authority_weight": 0.6,
-    "specificity_score": 0.2,
-    "confidence_score": 0.0,
-    "confirmed": false,
-    "symbols_affected": [
-      "SOL",
-      "ADA"
-    ],
     "rubric_version": 3,
     "provider": "groq",
     "final_confirmed": false
